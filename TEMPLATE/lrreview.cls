@@ -228,7 +228,7 @@
 %% \lrfigure{file}{Caption}{Source and notes}
 \newcounter{lrfigure}
 \newcommand{\lrfigure}[3]{%
-  \par\vspace{4mm}\noindent\begin{minipage}{\linewidth}\refstepcounter{lrfigure}%
+  \par\vspace{4mm}\refstepcounter{lrfigure}\noindent\begin{minipage}{\linewidth}%
   {\lrsanssb\fontsize{8}{10}\selectfont
   {\color{tweed}Figure \thelrfigure.}\hspace{1.5mm}#2}\par\vspace{2mm}%
   \noindent\includegraphics[width=\linewidth]{#1}\par
