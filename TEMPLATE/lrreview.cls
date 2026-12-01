@@ -173,7 +173,7 @@
 
 %% Keep headings with the text that follows (no forced page breaks anywhere,
 %% except after the front page).
-\preto\section{\Needspace{14\baselineskip}}
+\preto\section{\Needspace{20\baselineskip}}
 \preto\subsection{\Needspace{9\baselineskip}}
 \preto\subsubsection{\Needspace{5\baselineskip}}
 
