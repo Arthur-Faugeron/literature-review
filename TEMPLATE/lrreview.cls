@@ -100,6 +100,8 @@
 \frenchspacing
 \widowpenalty=10000
 \clubpenalty=10000
+%% Paragraphs are never split across two pages (CLAUDE.md, page flow).
+\interlinepenalty=10000
 \hyphenpenalty=10000
 \exhyphenpenalty=10000
 
@@ -222,7 +224,7 @@
    {\color{tweed}Table \thelrtable.}\hspace{1.5mm}#1}\par\vspace{2mm}%
    \begingroup\lrsans\fontsize{8.4}{10.5}\selectfont\noindent}
   {\endgroup\par}
-\newcommand{\lrsource}[1]{\par\vspace{1.6mm}{\lrsans\fontsize{7.4}{9.6}\selectfont\color{tweed}\raggedright #1\par}\vspace{1mm}}
+\newcommand{\lrsource}[1]{\par\nopagebreak\vspace{1.6mm}{\lrsans\fontsize{7.4}{9.6}\selectfont\color{tweed}\raggedright #1\par}\vspace{1mm}}
 
 %% ---- Figures ----------------------------------------------------------------
 %% \lrfigure{file}{Caption}{Source and notes}
